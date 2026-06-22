@@ -1,0 +1,6 @@
+{
+  "name": "YSD - SaaS Comptabilité",
+  "description": "Application SaaS de comptabilité moderne et performante avec support multi-devises (FCFA, MAD, USD, EUR), facturation, gestion de stock, rapports de performance, transactions et clients.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
